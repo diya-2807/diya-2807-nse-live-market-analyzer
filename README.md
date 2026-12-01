@@ -1,6 +1,6 @@
 # Market Desk — Live Stock Market Analyzer
 
-🚀 **Live Demo:** [Open Market Desk](https://marketdesk-imha3pd9vbkzstv3kkmoy3.streamlit.app/)
+
 
 ---
 
